@@ -148,13 +148,21 @@ with st.sidebar:
 # ---------------------------------------------------------------- main chat
 st.subheader("Ask your data anything")
 
-for m in st.session_state.messages:
+for msg_idx, m in enumerate(st.session_state.messages):
     with st.chat_message(m["role"]):
         st.markdown(m.get("content", ""))
-        for chart_id in m.get("chart_ids", []):
+        for chart_idx, chart_id in enumerate(m.get("chart_ids", [])):
             spec = get_plotly_spec(chart_id)
             if spec:
-                st.plotly_chart(go.Figure(spec), use_container_width=True)
+                # Streamlit derives element IDs from type + parameters, so the same
+                # chart spec rendered twice (e.g. a repeated question) collides with
+                # StreamlitDuplicateElementId. A key from the message and chart
+                # position is unique for every chart rendered in a run.
+                st.plotly_chart(
+                    go.Figure(spec),
+                    use_container_width=True,
+                    key=f"chart-{msg_idx}-{chart_idx}-{chart_id}",
+                )
         if st.session_state.show_reasoning and m.get("reasoning"):
             with st.expander("🧠 Reasoning & retrieved context"):
                 st.markdown(m["reasoning"])
@@ -185,10 +193,17 @@ if question:
         tools = payload.get("tools", [])
 
         placeholder.markdown(answer)
-        for chart_id in chart_ids:
+        # This answer is appended to messages below, at index len(messages); using
+        # that index matches the key the history loop gives it on later reruns.
+        new_msg_idx = len(st.session_state.messages)
+        for chart_idx, chart_id in enumerate(chart_ids):
             spec = get_plotly_spec(chart_id)
             if spec:
-                st.plotly_chart(go.Figure(spec), use_container_width=True)
+                st.plotly_chart(
+                    go.Figure(spec),
+                    use_container_width=True,
+                    key=f"chart-{new_msg_idx}-{chart_idx}-{chart_id}",
+                )
             else:
                 st.image(f"{API_BASE}/api/charts/{chart_id}/image", use_container_width=True)
 
