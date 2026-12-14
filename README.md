@@ -12,9 +12,11 @@ Hybrid-retrieval RAG over your business documents, grounded text-to-SQL over you
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-hybrid%20RAG-6E44FF)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-[Quickstart](#quickstart) · [How the RAG works](#how-the-rag-pipeline-works) · [Evaluation](#evaluation) · [▶ Demo video (MP4)](images/querylens_demo.mp4)
+[▶ Watch the 1-minute demo](images/querylens_demo.mp4) · [Quickstart](#quickstart) · [How the RAG works](#how-the-rag-pipeline-works) · [Evaluation](#evaluation)
 
-<a href="images/querylens_demo.mp4"><img src="images/querylens_demo.gif" alt="Demo: loading sample data and documents, a documentation question answered with a citation, a docs + data question answered with the documented definition applied as SQL, a revenue-by-region answer, the dashboard, and dark mode" width="90%"></a>
+<a href="images/querylens_demo.mp4"><img src="images/querylens_demo.gif" alt="Demo: a question the documents don't cover is answered with 'I couldn't find this in the uploaded documents', then 'How many high-value transactions were made in Mumbai?' is answered with 49, the documented definition total > 10,000 and the SQL that ran" width="90%"></a>
+
+<sub>Click the GIF for the full 1-minute demo: cited answers from your docs, refusing questions the docs don't cover, definitions turned into SQL, charts, data quality, anomaly detection and dashboards.</sub>
 
 </div>
 
