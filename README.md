@@ -5,16 +5,18 @@
 **Ask your data, and its documentation, in plain English.**
 Hybrid-retrieval RAG over your business documents, grounded text-to-SQL over your CSVs, every answer cited.
 
-[![CI](https://github.com/arshkalra17/QueryLens--AI-Data-Analyst/actions/workflows/ci.yml/badge.svg)](https://github.com/arshkalra17/QueryLens--AI-Data-Analyst/actions/workflows/ci.yml)
+[![CI](https://github.com/arshkalra17/QueryLens/actions/workflows/ci.yml/badge.svg)](https://github.com/arshkalra17/QueryLens/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.12%20%7C%203.14-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-hybrid%20RAG-6E44FF)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-[Quickstart](#quickstart) · [How the RAG works](#how-the-rag-pipeline-works) · [Evaluation](#evaluation) · [▶ Demo video (MP4)](images/querylens_demo.mp4)
+[▶ Watch the 1-minute demo](images/querylens_demo.mp4) · [Quickstart](#quickstart) · [How the RAG works](#how-the-rag-pipeline-works) · [Evaluation](#evaluation)
 
-<a href="images/querylens_demo.mp4"><img src="images/querylens_demo.gif" alt="Demo: loading sample data and documents, a documentation question answered with a citation, a docs + data question answered with the documented definition applied as SQL, a revenue-by-region answer, the dashboard, and dark mode" width="90%"></a>
+<a href="images/querylens_demo.mp4"><img src="images/querylens_demo.gif" alt="Demo: a question the documents don't cover is answered with 'I couldn't find this in the uploaded documents', then 'How many high-value transactions were made in Mumbai?' is answered with 49, the documented definition total > 10,000 and the SQL that ran" width="90%"></a>
+
+<sub>Click the GIF for the full 1-minute demo: cited answers from your docs, refusing questions the docs don't cover, definitions turned into SQL, charts, data quality, anomaly detection and dashboards.</sub>
 
 </div>
 
@@ -117,8 +119,8 @@ passages go into the prompt, and an audit step injects a documented filter the m
 ### Docker (recommended)
 
 ```bash
-git clone https://github.com/arshkalra17/QueryLens--AI-Data-Analyst.git
-cd QueryLens--AI-Data-Analyst
+git clone https://github.com/arshkalra17/QueryLens.git
+cd QueryLens
 cp .env.example .env          # optional: add GROQ_API_KEY for LLM answers
 docker compose up --build
 ```
