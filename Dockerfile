@@ -12,7 +12,7 @@ FROM python:3.14-slim
 
 LABEL org.opencontainers.image.title="QueryLens" \
       org.opencontainers.image.description="RAG + SQL-powered AI data analyst (Groq, DuckDB, ChromaDB)" \
-      org.opencontainers.image.source="https://github.com/arshkalra17/QueryLens--AI-Data-Analyst" \
+      org.opencontainers.image.source="https://github.com/arshkalra17/QueryLens" \
       org.opencontainers.image.licenses="MIT"
 
 ENV PYTHONUNBUFFERED=1 \

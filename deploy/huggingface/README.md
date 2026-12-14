@@ -25,4 +25,4 @@ Sample datasets and documents are preloaded. Try:
 This is a shared demo: uploads are visible to other visitors and are wiped on restart,
 and requests are rate-limited per visitor.
 
-Source code, benchmarks and methodology: https://github.com/arshkalra17/QueryLens--AI-Data-Analyst
+Source code, benchmarks and methodology: https://github.com/arshkalra17/QueryLens
