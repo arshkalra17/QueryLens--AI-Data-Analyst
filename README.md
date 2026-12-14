@@ -5,7 +5,7 @@
 **Ask your data, and its documentation, in plain English.**
 Hybrid-retrieval RAG over your business documents, grounded text-to-SQL over your CSVs, every answer cited.
 
-[![CI](https://github.com/arshkalra17/QueryLens--AI-Data-Analyst/actions/workflows/ci.yml/badge.svg)](https://github.com/arshkalra17/QueryLens--AI-Data-Analyst/actions/workflows/ci.yml)
+[![CI](https://github.com/arshkalra17/QueryLens/actions/workflows/ci.yml/badge.svg)](https://github.com/arshkalra17/QueryLens/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.12%20%7C%203.14-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
@@ -119,8 +119,8 @@ passages go into the prompt, and an audit step injects a documented filter the m
 ### Docker (recommended)
 
 ```bash
-git clone https://github.com/arshkalra17/QueryLens--AI-Data-Analyst.git
-cd QueryLens--AI-Data-Analyst
+git clone https://github.com/arshkalra17/QueryLens.git
+cd QueryLens
 cp .env.example .env          # optional: add GROQ_API_KEY for LLM answers
 docker compose up --build
 ```
